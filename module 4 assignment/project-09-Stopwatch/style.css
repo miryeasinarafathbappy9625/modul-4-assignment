@@ -1,0 +1,60 @@
+ body{
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 100px;
+            background: #f2f2f2;
+        }
+
+        .stopwatch{
+            background: white;
+            width: 300px;
+            margin: auto;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px gray;
+        }
+
+        h1{
+            font-size: 50px;
+            color: #333;
+        }
+
+        button{
+            padding: 12px 20px;
+            margin: 5px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 18px;
+        }
+
+        #start{
+            background: green;
+            color:white;
+            transition: 0.5s;
+        }
+        #start:hover{
+            background: rgb(12, 95, 12) ;
+             transform: scale(1.1);
+        }
+
+        #stop{
+            background: red;
+            color:white;
+             transition: 0.5s
+        }
+        #stop:hover{
+            background: rgb(146, 23, 23);
+            transform: scale(1.1);
+        }
+
+        #reset{
+            background: blue;
+            color:white;
+            transition: 0.5s
+        }
+
+        #reset:hover{
+            background: rgb(49, 49, 197);
+            transform: scale(1.1);
+        }

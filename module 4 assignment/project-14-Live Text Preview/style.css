@@ -1,0 +1,40 @@
+  body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 100px;
+            background: #f2f2f2;
+            display: flex;
+            column-gap: 20px;
+           
+        }
+
+        .box {
+            background: white;
+            width: 350px;
+            margin: auto;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px gray;
+            
+            
+        }
+
+        input {
+            width: 90%;
+            padding: 12px;
+            font-size: 18px;
+            border: 1px solid gray;
+            border-radius: 5px;
+        }
+
+        h2 {
+            margin-top: 30px;
+            color: green;
+        }
+
+        #preview {
+            font-size: 25px;
+            font-weight: bold;
+            color: blue;
+            text-align: justify;
+        }
